@@ -171,6 +171,24 @@ a:hover { text-decoration: underline; }
 .showcase-main .lede { margin-bottom: 24px; }
 .showcase-side { display: grid; gap: 20px; }
 
+.showcase-divider {
+  margin-top: 64px;
+  padding-top: 56px;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 70px;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88em;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 1px 6px;
+  color: var(--text);
+}
+
+
 .video-card {
   display: block;
   background: var(--surface);

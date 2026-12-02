@@ -4,16 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jean Joseph: Enterprise AI GTM Leader &amp; Hands-On AI Systems Builder</title>
-<meta name="description" content="Jean Joseph: Enterprise AI GTM leader who designs, governs, and ships real AI applications and multi-agent systems. Featured build: LoreLock Studio (OpenAI Build Week).">
+<meta name="description" content="Jean Joseph: Enterprise AI GTM leader who designs, governs, and ships real AI applications and multi-agent systems. Featured builds: LoreLock Studio and Roboflow GTM Lead Ops.">
 <link rel="canonical" href="https://ahoodie27.github.io/">
 <meta property="og:title" content="Jean Joseph: Enterprise AI GTM Leader &amp; Hands-On AI Systems Builder">
-<meta property="og:description" content="Enterprise AI GTM leader who designs, governs, and ships real AI applications and multi-agent systems. Featured build: LoreLock Studio (OpenAI Build Week).">
+<meta property="og:description" content="Enterprise AI GTM leader who designs, governs, and ships real AI applications and multi-agent systems. Featured builds: LoreLock Studio and Roboflow GTM Lead Ops.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ahoodie27.github.io/">
 <meta property="og:image" content="https://i.ytimg.com/vi/kytSw951lg8/maxresdefault.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Jean Joseph: Enterprise AI GTM Leader &amp; Hands-On AI Systems Builder">
-<meta name="twitter:description" content="Enterprise AI GTM leader who designs, governs, and ships real AI applications and multi-agent systems. Featured build: LoreLock Studio (OpenAI Build Week).">
+<meta name="twitter:description" content="Enterprise AI GTM leader who designs, governs, and ships real AI applications and multi-agent systems. Featured builds: LoreLock Studio and Roboflow GTM Lead Ops.">
 <meta name="twitter:image" content="https://i.ytimg.com/vi/kytSw951lg8/maxresdefault.jpg">
 <meta name="theme-color" content="#101214">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314171a'/%3E%3Ctext x='32' y='43' font-family='Arial, Helvetica, sans-serif' font-size='27' font-weight='700' fill='%23c9a35f' text-anchor='middle'%3EJJ%3C/text%3E%3C/svg%3E">
@@ -28,7 +28,7 @@
   <div class="container nav-inner">
     <a class="brand" href="#top">Jean Joseph</a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="#lorelock">Featured Build</a>
+      <a href="#lorelock">Featured Builds</a>
       <a href="#lab">AI Lab</a>
       <a href="#highlights">Highlights</a>
       <a href="#gtm">GTM Work</a>
@@ -45,7 +45,7 @@
       <h1>Jean Joseph</h1>
       <p class="headline">Enterprise AI go-to-market leader who designs, governs, and ships production AI applications and multi-agent systems: hands-on, not from the sidelines.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#lorelock">View Featured Build</a>
+        <a class="btn btn-primary" href="#lorelock">View Featured Builds</a>
         <a class="btn btn-ghost" href="https://youtu.be/kytSw951lg8" target="_blank" rel="noopener">Watch 2.5-Min Demo</a>
         <a class="btn btn-ghost" href="https://github.com/aHoodie27" target="_blank" rel="noopener">GitHub</a>
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/jean-joseph-914a2887/" target="_blank" rel="noopener">LinkedIn</a>
@@ -59,7 +59,7 @@
     </div>
   </section>
 
-  <!-- ============ FEATURED BUILD ============ -->
+  <!-- ============ FEATURED BUILDS ============ -->
   <section id="lorelock" class="section">
     <div class="container">
       <h2>LoreLock Studio</h2>
@@ -104,6 +104,54 @@
               <li><a href="https://devpost.com/software/lorelock-studio" target="_blank" rel="noopener">Devpost Submission</a></li>
               <li><a href="https://youtu.be/kytSw951lg8" target="_blank" rel="noopener">Narrated Video Demo (2:34)</a></li>
             </ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="roboflow-gtm" class="showcase-divider">
+        <p class="section-kicker">GTM systems &amp; computer vision workflow</p>
+        <h2>Roboflow GTM Lead Ops</h2>
+        <div class="showcase">
+          <div class="showcase-main">
+            <p class="lede">A governed conference-badge and business-card ingestion pipeline built with Roboflow Workflows. Pairs versioned vision extraction (OCR + structured VLM + JSON Parser) with deterministic data hygiene, four-path Salesforce deduplication and territory routing, and a dry-run human approval gate so event scans reach sales reps fast without polluting CRM data.</p>
+            <div class="card">
+              <h3>How it works</h3>
+              <ul class="tight">
+                <li>Versioned Roboflow Workflow v1.0 spec (<code>ocr_model@v1</code>, <code>google_gemini@v6</code>, <code>json_parser@v1</code>) with selector validation, base64 image decoding to disk, and Serverless or Self-Hosted Inference support.</li>
+                <li>Four-path Salesforce deduplication engine (<code>ATTACH_CAMPAIGN_MEMBER</code>, <code>MERGE_OR_ENRICH_LEAD</code>, <code>CREATE_CONTACT_UNDER_ACCOUNT</code>, <code>CREATE_LEAD</code>) preserving existing account ownership and speed-to-lead SLAs.</li>
+                <li>AI governance gate defaulting to dry-run staging: flags low OCR confidence, email typos, personal domains, non-lead flyers, and open-lead field conflicts inside a RevOps Review Console with toggleable OCR bounding boxes.</li>
+                <li>Zero-credential deterministic demo mode and automated test suite (8 passing unit, end-to-end, and HTTP API tests) with idempotent <code>Capture_Hash__c</code> upsert JSON and Salesforce Data Loader CSV exports.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="showcase-side">
+            <div class="card">
+              <h3>Pipeline Stages</h3>
+              <ul class="tight">
+                <li><strong>1. Vision Extraction:</strong> Roboflow Workflow v1.0 OCR + structured fields + per-token confidence.</li>
+                <li><strong>2. Data Hygiene:</strong> E.164 phone checks, typo detection, seniority tiering, SHA-256 capture hash.</li>
+                <li><strong>3. CRM Dedup &amp; Routing:</strong> Contact, Open Lead, Account domain, and round-robin territory assignment.</li>
+                <li><strong>4. Governance Console:</strong> Dry-run approval queue, live re-routing, and idempotent commits.</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Stack</h3>
+              <ul class="chip-list">
+                <li>Roboflow Workflows</li>
+                <li>Python 3</li>
+                <li>SQLite</li>
+                <li>OCR + Gemini VLM</li>
+                <li>Salesforce Data Model</li>
+                <li>AI Governance</li>
+                <li>Zero-Build Web UI</li>
+              </ul>
+              <h3 class="proof-heading">Proof</h3>
+              <ul class="proof-links">
+                <li><a href="https://ahoodie27.github.io/roboflow-gtm-lead-ops/" target="_blank" rel="noopener">Interactive Demo Snapshot</a></li>
+                <li><a href="https://github.com/aHoodie27/roboflow-gtm-lead-ops" target="_blank" rel="noopener">GitHub Repository</a></li>
+                <li><a href="https://github.com/aHoodie27/roboflow-gtm-lead-ops/blob/main/workflows/badge_capture_workflow.json" target="_blank" rel="noopener">Roboflow Workflow v1.0 Spec</a></li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
