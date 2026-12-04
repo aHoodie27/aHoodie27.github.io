@@ -155,6 +155,33 @@
           </div>
         </div>
       </div>
+
+      <div id="systems-engineering" class="showcase-divider">
+        <p class="section-kicker">Systems &amp; engineering depth</p>
+        <h2>Steam Deck Game Engineering &amp; Verification Toolkit</h2>
+        <div class="card">
+          <p class="compact-lede">Clean-room Python 3 stdlib tooling, scoped GLSL shader engineering notes, and automated visual verification captures from shipping native x86-64 Linux/Vulkan game ports (<code>v3.7</code> / <code>v3.8</code>), L&Ouml;VE2D voxel runtime systems (<code>57,150+</code> automated LuaJIT/Lupa assertions), and sandboxed Steam Deck QA pipelines.</p>
+          <ul class="tight">
+            <li><strong>ELF64 &amp; GNU BFD Link-Map Auditor:</strong> Static W^X, NX stack, symbol, and deterministic <code>LOAD</code>-order verification across <code>67.99 MB</code> native Linux/Vulkan binaries.</li>
+            <li><strong>Scoped GLSL Shaders &amp; Headless Vulkan QA:</strong> Identical-frame (<code>frame 6700</code>) A/B shader verification and <code>v3.8</code> effect captures inside zero-capability <code>bwrap</code> + headless <code>gamescope</code>/<code>Xvfb</code> sandboxes.</li>
+            <li><strong>Packaging &amp; Handheld Config Automation:</strong> <code>ZipInfo</code>/CRC-32 <code>.love</code> delta verifier, atomic binary Steam <code>shortcuts.vdf</code> manager, and dual-format (<code>INI</code> + <code>TOML</code>) layout/input configurator (8/8 stdlib unit tests passing).</li>
+          </ul>
+          <ul class="chip-list compact-chips">
+            <li>Python 3 Stdlib</li>
+            <li>ELF64 / GNU BFD</li>
+            <li>Vulkan &amp; GLSL</li>
+            <li>L&Ouml;VE2D / LuaJIT</li>
+            <li>Linux Sandboxing (bwrap)</li>
+            <li>Automated Visual QA</li>
+          </ul>
+          <ul class="proof-links inline-links">
+            <li><a href="https://github.com/aHoodie27/steam-deck-game-engineering" target="_blank" rel="noopener">GitHub Repository</a></li>
+            <li><a href="https://github.com/aHoodie27/steam-deck-game-engineering/blob/main/docs/01-native-vulkan-port-engineering.md" target="_blank" rel="noopener">Native Vulkan Port Notes</a></li>
+            <li><a href="https://github.com/aHoodie27/steam-deck-game-engineering/blob/main/docs/02-love2d-voxel-engine-modding.md" target="_blank" rel="noopener">L&Ouml;VE2D Runtime Notes</a></li>
+            <li><a href="https://github.com/aHoodie27/steam-deck-game-engineering/blob/main/docs/03-steam-deck-automation-and-qa.md" target="_blank" rel="noopener">Sandboxed QA Pipeline</a></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
