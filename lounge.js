@@ -12,7 +12,7 @@
   const room = document.getElementById('room');
   const roster = document.getElementById('roster');
   const directory = document.getElementById('directory');
-  const motion = document.getElementById('motion');
+  const motionPreference = document.getElementById('reduce-motion');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const actors = Object.create(null);
   const poses = ['idle','step-a','step-b','work-a','work-b','chill'];
@@ -57,15 +57,15 @@
   let paused=preference===null?reduce.matches:preference==='paused';
   if(!window.LoungeActors) return;
   const cast = window.LoungeActors.mount({room,actors,layout:layout(),paused});
-  motion.hidden=false;
   function renderMotion(){
-    const name=paused?'Play motion':'Pause motion';
-    motion.dataset.paused=String(paused); motion.setAttribute('aria-label',name); motion.title=name;
-    motion.querySelector('.motion-title').textContent=paused?'Play':'Pause';
+    if(motionPreference) motionPreference.checked=paused;
     cast.setPaused(paused||roster.open);
   }
   renderMotion();
-  motion.addEventListener('click',()=>{paused=!paused;preference=paused?'paused':'playing';saveSetting(preference);renderMotion();});
+  if(motionPreference){
+    motionPreference.closest('label').hidden=false;
+    motionPreference.addEventListener('change',()=>{paused=motionPreference.checked;preference=paused?'paused':'playing';saveSetting(preference);renderMotion();});
+  }
   reduce.addEventListener('change',event=>{if(preference!==null)return;paused=event.matches;renderMotion();});
   roster.addEventListener('toggle',renderMotion);
   document.addEventListener('pointerdown',event=>{if(roster.open&&!roster.contains(event.target))roster.open=false;});
