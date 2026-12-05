@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172337">
+  <meta name="description" content="About Jean, enterprise AI go-to-market and three independent projects with public demos, source code and engineering notes.">
+  <title>Work log | Jean’s lounge</title>
+  <link rel="stylesheet" href="../field-guide.css">
+</head>
+<body class="work-page">
+  <a class="skip" href="#content">Skip to main content</a>
+  <header class="topbar">
+    <nav class="shell" aria-label="Lounge navigation">
+      <a class="return-link" href="../index.html"><span aria-hidden="true">←</span> Back to the lounge</a>
+      <a class="bar-link" href="#studio">Crew index <span aria-hidden="true">→</span></a>
+    </nav>
+  </header>
+  <main id="content" class="shell" tabindex="-1">
+    <header class="work-cover">
+      <div>
+        <p class="eye">Lounge field guide <span aria-hidden="true">/</span> Project register</p>
+        <h1>Work log</h1>
+        <p class="deck">Jean sets the problem and decides what ships. These three independent projects show where his AI crew helps with the workflow, the engineering, or the checks.</p>
+      </div>
+      <nav class="contents" aria-label="Work log contents">
+        <h2>In this log</h2>
+        <ol>
+          <li><a href="#builds">Shipped builds</a></li>
+          <li><a href="#about">About Jean</a></li>
+          <li><a href="#studio">Meet the crew</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
+    </header>
+
+    <section id="builds" class="chapter" aria-labelledby="builds-title">
+      <div class="chapter-heading"><span class="page-number" aria-hidden="true">I.</span><h2 id="builds-title">Shipped builds</h2></div>
+      <article id="roboflow-gtm" class="record" aria-labelledby="roboflow-title">
+        <header>
+          <p class="category">01 / Revenue operations</p>
+          <h3 id="roboflow-title"><a class="permalink" href="#roboflow-gtm" title="Link to this project">Roboflow GTM Lead Ops<span aria-hidden="true"> §</span></a></h3>
+          <p class="credit">Jean with <a href="../crew/coordinator/index.html">the Coordinator</a></p>
+        </header>
+        <div class="record-body">
+          <p>A conference badge belongs with the right rep, not in the CRM as a duplicate. This pipeline reads badges and business cards, checks the extracted details against existing records and stages a proposed update for human review.</p>
+          <p><strong>What to look for:</strong> the review console shows the scanned text alongside the proposed match. The public demo is a dry-run snapshot, not a live Salesforce connection.</p>
+          <ul class="proof-links" aria-label="Roboflow GTM Lead Ops links">
+            <li><a href="https://ahoodie27.github.io/roboflow-gtm-lead-ops/">Demo snapshot</a></li>
+            <li><a href="https://github.com/aHoodie27/roboflow-gtm-lead-ops">GitHub repository</a></li>
+            <li><a href="https://github.com/aHoodie27/roboflow-gtm-lead-ops/blob/main/workflows/badge_capture_workflow.json">Workflow spec</a></li>
+          </ul>
+        </div>
+      </article>
+      <article id="lorelock" class="record" aria-labelledby="lorelock-title">
+        <header>
+          <p class="category">02 / Visual storytelling</p>
+          <h3 id="lorelock-title"><a class="permalink" href="#lorelock" title="Link to this project">LoreLock Studio<span aria-hidden="true"> §</span></a></h3>
+          <p class="credit">From the lounge: <a href="../crew/story-director/index.html">the Story Director on continuity</a> and <a href="../crew/coordinator/index.html">the Coordinator on workflow</a></p>
+        </header>
+        <div class="record-body">
+          <p>A character’s prop or wardrobe can change between panels without anyone noticing. LoreLock turns a story bible and scene into a shot plan, checks candidate panels against that plan and records each verdict in an evidence ledger.</p>
+          <p><strong>What to look for:</strong> the bundled demo case needs no credentials. Follow a continuity error from the panel to the canon detail it contradicts and the suggested fix.</p>
+          <ul class="proof-links" aria-label="LoreLock Studio links">
+            <li><a href="https://lorelock-studio.onrender.com">Live demo</a></li>
+            <li><a href="https://youtu.be/kytSw951lg8">Video walkthrough (2:34)</a></li>
+            <li><a href="https://github.com/aHoodie27/lorelock-studio">GitHub repository</a></li>
+            <li><a href="https://devpost.com/software/lorelock-studio">Devpost submission</a></li>
+          </ul>
+        </div>
+      </article>
+      <article id="systems-engineering" class="record" aria-labelledby="systems-title">
+        <header>
+          <p class="category">03 / Handheld systems</p>
+          <h3 id="systems-title"><a class="permalink" href="#systems-engineering" title="Link to this project">Steam Deck Toolkit<span aria-hidden="true"> §</span></a></h3>
+          <p class="credit">Jean with <a href="../crew/game-engineer/index.html">the Game Engineer</a> and <a href="../crew/coordinator/index.html">the Coordinator</a></p>
+        </header>
+        <div class="record-body">
+          <p>A desktop build can pass and still look wrong on the handheld. The Steam Deck Game Engineering &amp; Verification Toolkit documents native Linux checks, package verification and visual tests for Vulkan and LÖVE2D game builds.</p>
+          <p><strong>What to look for:</strong> the shader notes compare the same frame before and after a change. That makes the effect visible without a camera move muddying the comparison.</p>
+          <ul class="proof-links" aria-label="Steam Deck Toolkit links">
+            <li><a href="https://github.com/aHoodie27/steam-deck-game-engineering">GitHub repository</a></li>
+            <li><a href="https://github.com/aHoodie27/steam-deck-game-engineering/blob/main/docs/01-native-vulkan-port-engineering.md">Native Vulkan notes</a></li>
+            <li><a href="https://github.com/aHoodie27/steam-deck-game-engineering/blob/main/docs/02-love2d-voxel-engine-modding.md">LÖVE2D runtime notes</a></li>
+            <li><a href="https://github.com/aHoodie27/steam-deck-game-engineering/blob/main/docs/03-steam-deck-automation-and-qa.md">Sandboxed QA pipeline</a></li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="about" class="chapter" aria-labelledby="about-title">
+      <div class="chapter-heading"><span class="page-number" aria-hidden="true">II.</span><h2 id="about-title">About Jean</h2></div>
+      <div class="prose">
+        <p><strong>Enterprise AI go-to-market (GTM).</strong> I find new accounts, learn what their teams need and work with them through onboarding and adoption. I also build tools for account research and CRM housekeeping, and teach teammates how to use AI in their daily work.</p>
+        <p><strong>At the lounge.</strong> I work with five specialist AI collaborators. I bring the problem, test what we build and decide what goes out. The projects in this log are personal work, separate from my commercial role.</p>
+      </div>
+    </section>
+
+    <section id="studio" class="chapter" aria-labelledby="studio-title">
+      <div class="chapter-heading"><span class="page-number" aria-hidden="true">III.</span><h2 id="studio-title">Meet the crew</h2></div>
+      <p class="prose">Choose a teammate to see what Jean asks them to do, how they help, and where their responsibility ends.</p>
+      <ul class="crew-index">
+        <li><a href="../crew/coordinator/index.html"><img src="../assets/portraits/coordinator.jpg" width="512" height="512" loading="lazy" alt=""><span class="names"><span class="index-number" aria-hidden="true">01</span><span class="credit-person">Hiro</span><small class="work-role">Coordinator</small></span></a></li>
+        <li><a href="../crew/game-engineer/index.html"><img src="../assets/portraits/game-engineer.jpg" width="512" height="512" loading="lazy" alt=""><span class="names"><span class="index-number" aria-hidden="true">02</span><span class="credit-person">X</span><small class="work-role">Game Engineer</small></span></a></li>
+        <li><a href="../crew/risk-educator/index.html"><img src="../assets/portraits/risk-educator.jpg" width="512" height="512" loading="lazy" alt=""><span class="names"><span class="index-number" aria-hidden="true">03</span><span class="credit-person">Kai</span><small class="work-role">Risk Educator</small></span></a></li>
+        <li><a href="../crew/story-director/index.html"><img src="../assets/portraits/story-director.jpg" width="512" height="512" loading="lazy" alt=""><span class="names"><span class="index-number" aria-hidden="true">04</span><span class="credit-person">Sumi</span><small class="work-role">Story Director</small></span></a></li>
+        <li><a href="../crew/prototype-engineer/index.html"><img src="../assets/portraits/prototype-engineer.jpg" width="512" height="512" loading="lazy" alt=""><span class="names"><span class="index-number" aria-hidden="true">05</span><span class="credit-person">Todo</span><small class="work-role">Prototype Engineer</small></span></a></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="chapter" aria-labelledby="contact-title">
+      <div class="chapter-heading"><span class="page-number" aria-hidden="true">IV.</span><h2 id="contact-title">Contact Jean</h2></div>
+      <p class="prose">Open to conversations about GTM engineering, AI platforms, enterprise account leadership and hands-on builder collaborations.</p>
+      <ul class="contact-links">
+        <li><a href="https://www.linkedin.com/in/jean-joseph-914a2887/">LinkedIn</a></li>
+        <li><a href="https://github.com/aHoodie27">GitHub profile</a></li>
+        <li><a href="mailto:jeanjoseph92@gmail.com">Email Jean</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="colophon">
+    <div class="shell">
+      <p>Lounge field guide <span aria-hidden="true">/</span> Work log</p>
+      <a href="../index.html">Back to the lounge</a>
+    </div>
+  </footer>
+</body>
+</html>
