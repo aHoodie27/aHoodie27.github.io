@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   // Accept the public portfolio's old bookmarks without adding another section under the room.
-  const oldSpots = new Set(['about','builds','contact','roboflow-gtm','lorelock','systems-engineering']);
+  const oldSpots = new Set(['about','builds','contact','roboflow-gtm','lorelock','systems-engineering','testimonials']);
   function savedBookmark() {
     const anchor = location.hash.slice(1);
     if (oldSpots.has(anchor)) { location.replace('work/index.html#' + anchor); return true; }
