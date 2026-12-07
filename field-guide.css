@@ -8,6 +8,7 @@
   --paper: #f5f2e9;
   --persimmon: #ffac79;
   --saffron: #ffcf74;
+  --lavender: #b89cff;
   --muted: #b3c4d0;
   --rule: #637083;
   --fine-rule: #4b596e;
@@ -27,6 +28,7 @@ body {
 body.coordinator { --accent: var(--moon); }
 body.game-engineer, body.story-director { --accent: var(--persimmon); }
 body.risk-educator { --accent: var(--moon); }
+body.gtm-strategist { --accent: var(--lavender); }
 a { color: var(--saffron); text-underline-offset: .22em; text-decoration-thickness: 1px; }
 a:hover { color: var(--paper); text-decoration-thickness: 2px; }
 a:focus-visible, [tabindex="-1"]:focus-visible { outline: 3px solid var(--saffron); outline-offset: 4px; }

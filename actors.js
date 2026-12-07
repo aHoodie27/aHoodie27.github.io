@@ -2,7 +2,7 @@
    moves with each sprite, so tapping and opening in a new tab are normal browser links. */
 (() => {
   'use strict';
-  const casting={'coordinator':{speed:4.9,opening:'work',fraction:.32},'game-engineer':{speed:6.0,opening:'walk',fraction:.62},'risk-educator':{speed:4.5,opening:'work',fraction:.69},'story-director':{speed:5.0,opening:'chill',fraction:.38},'prototype-engineer':{speed:5.7,opening:'walk',leg:2,fraction:.54}};
+  const casting={'coordinator':{speed:4.9,opening:'work',fraction:.32},'game-engineer':{speed:6.0,opening:'walk',fraction:.62},'risk-educator':{speed:4.5,opening:'work',fraction:.69},'story-director':{speed:5.0,opening:'chill',fraction:.38},'prototype-engineer':{speed:5.7,opening:'walk',leg:2,fraction:.54},'gtm-strategist':{speed:5.2,opening:'work',fraction:.45}};
   function plan(points,aspect,speed){
     const cuts=[];let end=0;
     function add(state,a,b,length){if(length<=0)return;const start=end;end+=length;cuts.push({state,a,b,start,end});}
