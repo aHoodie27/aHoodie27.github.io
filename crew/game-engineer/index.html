@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#172337">
-  <meta name="description" content="I help Jean find what a desktop test misses by checking game builds on the handheld itself.">
+  <meta name="description" content="Game design and systems engineering with Jean: difficulty rebalancing, quality-of-life systems, custom combat mechanics, and handheld verification across three modified Pokémon titles.">
   <title>X · Game Engineer | Jean Joseph’s studio</title>
-  <link rel="stylesheet" href="../../field-guide.css">
+  <link rel="stylesheet" href="../../field-guide.css?v=4">
 </head>
 <body class="game-engineer">
   <a class="skip" href="#content">Skip to main content</a>
@@ -22,19 +22,128 @@
         <p class="eye">AI crew field guide <span aria-hidden="true">/</span> 02 of 06</p>
         <h1 id="name">X</h1>
         <p class="role-title">Game Engineer</p>
-        <p class="role">I help Jean find what a desktop test misses by checking game builds on the handheld itself.</p>
+        <p class="role">I partner with Jean on game design, difficulty rebalancing, quality-of-life systems, and Steam Deck verification across his custom Pokémon game modifications.</p>
       </header>
       <figure class="plate">
         <div class="plate-frame"><img src="../../assets/portraits/game-engineer.jpg" width="512" height="512" alt="Illustrated portrait of the Game Engineer in a high-collared jacket with red trim and a glowing red circuit ring."></div>
         <figcaption><span class="plate-label">Plate 02</span> <span class="station">The Handheld Bench</span></figcaption>
       </figure>
       <div class="field-notes">
-        <blockquote class="voice">“Desktop success never proves handheld behavior, so every claim gets checked against the real target environment.”</blockquote>
+        <blockquote class="voice">“Desktop success never proves handheld behavior, so every balance curve, menu flow, and shader pass gets checked on the real target.”</blockquote>
         <h2>How I work with Jean</h2>
-        <p>Jean wanted to see the change, not just read a build log. I helped compare the same game frame before and after a shader change so he could judge its effect. The toolkit shows those two captures side by side.</p>
+        <p>Jean is the designer and modder behind every gameplay decision here: who the difficulty curve serves, which battles need teeth, and where quality-of-life friction gets in the way of strategy. I help translate those design briefs into clean runtime hooks, scripted balance passes, custom GLSL shaders, and automated test harnesses, then verify the builds on his Steam Deck before he playtests them himself.</p>
+        <p class="boundary"><strong>Scope of this folio:</strong> This page documents Jean’s personal game-design and systems-modding work only. Original Pokémon titles, characters, and base assets belong to their respective creators; no ROMs, disc images, or instructions for obtaining game files are hosted or linked here.</p>
         <a class="route" href="../../work/index.html#systems-engineering">Open the Steam Deck Toolkit notes <span aria-hidden="true">→</span></a>
       </div>
     </article>
+
+    <section id="philosophy" class="chapter" aria-labelledby="philosophy-title">
+      <div class="chapter-heading"><span class="page-number" aria-hidden="true">I.</span><h2 id="philosophy-title">Design philosophy</h2></div>
+      <div class="design-pillars">
+        <article class="pillar">
+          <h3>Built for adult players seeking a real challenge</h3>
+          <p>Classic Pokémon campaigns were tuned for younger first-time players, which often lets experienced fans breeze through fights with over-leveled starters or raw stat checks. Jean’s core design goal across all three modified titles is giving returning adult players a harder, more tactical playthrough where team composition, move coverage, held items, and switch timing actually matter.</p>
+        </article>
+        <article class="pillar">
+          <h3>Harder battles, not tedious chores</h3>
+          <p>Difficulty and friction are separate levers. While trainer rosters, level curves, battle rules, and boss AI get tighter, repetitive busywork gets stripped out: reusable TMs, HM field actions without sacrificing battle movesets, portable storage and team utilities, and save-safe pacing so players spend time solving fights instead of grinding menus.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="chapter" aria-labelledby="projects-title">
+      <div class="chapter-heading"><span class="page-number" aria-hidden="true">II.</span><h2 id="projects-title">Modified games</h2></div>
+
+      <article id="colosseum" class="record" aria-labelledby="colosseum-title">
+        <header>
+          <p class="category">01 / Native doubles revamp (v1 to v4.5)</p>
+          <h3 id="colosseum-title"><a class="permalink" href="#colosseum" title="Link to Pokémon Colosseum systems breakdown">Pokémon Colosseum<span aria-hidden="true"> §</span></a></h3>
+          <p class="credit">Native x86-64 Linux and Vulkan host expansion for Steam Deck</p>
+        </header>
+        <div class="record-body">
+          <p>A layered C/C++ runtime expansion built around Colosseum’s double-battle format without mutating original disc data or breaking save compatibility, evolving across iterative personal-playthrough milestones through v4.5.</p>
+          <ul class="design-list">
+            <li><strong>Difficulty and encounter design:</strong> Expanded 777 opponent trainers into full 6-slot doubles rosters (+1,245 newly populated slots; 3,209 slots upgraded with competitive IVs, EVs, and held items) while preserving 159 curated boss leads. Added party-only adaptive scaling (+1 regular trainers, +3/+4/+5 boss tiers, +0 on capture encounters), 12 story boss encounters with an auto-rematch controller, and a deterministic-capable 8-slot tournament randomizer.</li>
+            <li><strong>Combat mechanics and custom content:</strong> Integrated Physical/Special split and Gen IV battle rules; 8 species-exclusive held Crests (Cobalt, Verdant, Abyssal Fang, Aurora, Volcanic, Storm, Solar, Lunar) with dedicated damage, defense, speed, and end-of-turn recovery hooks; custom signature moves (Meteor Wave, Aurora Blast, Sacred Eruption, Thunder Storm, Abyssal Rush, Moon Rush, Dawn Lance); purification-unlocked Legendary Beast abilities (Aurora Protection, Volcanic Aura, Storm Sovereign) with competitive awakening natures and movesets; and scoped Vulkan/GLSL battle shaders (Blue-Fire, Gen 8 Square-Shiny burst, Northern Lights borealis, Deep-Sea Trench surge).</li>
+            <li><strong>Player-experience (QoL) systems:</strong> Built an overworld P★DA utility hub (17-type Move Tutor, Move Relearner, PC Boxes 8 to 10 XD-style Purification Chamber with type-matchup Tempo, and Portable PC for Pokémon and Item Storage with safe save-menu lockout), a permanent reusable Key Item Time Flute, doubles battle target hints, move-category labels, and clean environment toggles for every feature layer.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="yellow-voxel" class="record" aria-labelledby="yellow-voxel-title">
+        <header>
+          <p class="category">02 / Voxel diorama and hard mode (through v66)</p>
+          <h3 id="yellow-voxel-title"><a class="permalink" href="#yellow-voxel" title="Link to Pokémon Yellow Legacy Voxel systems breakdown">Pokémon Yellow Legacy Voxel<span aria-hidden="true"> §</span></a></h3>
+          <p class="credit">Layered LÖVE 11.5 Lua feature module (v1.7.1) over DramaticShapeVoxelMod (v1.6.1, MIT) and a Gen 1 recompilation base</p>
+        </header>
+        <div class="record-body">
+          <p>Architected as a priority-layered mod on top of a 191-module, 17-subsystem LÖVE2D runtime so gameplay balance, visual upgrades, and save isolation stay cleanly separated from upstream voxel rendering.</p>
+          <ul class="design-list">
+            <li><strong>Difficulty and progression pacing:</strong> Enforced badge-gated Hard Mode level caps (12 up to 65), SET battle style, and no mid-battle bag items. Added an adaptive ordinary-trainer level floor across 27 trainer classes (bounded two levels below the current badge cap so fights stay sharp without forcing blanket grinding), 19 badge-scaled Route Ace rematches, 3 Guardian rematches, and targeted species and move balance passes (Charizard, Pikachu, Gyarados, Mewtwo, and Thunder PP).</li>
+            <li><strong>Visual presentation and QoL:</strong> Authored a Gen 2/Crystal-style 3-tone GLSL move palette shader and animated true-color battle sprites framed for Steam Deck’s 1280×800 screen. Added idempotent progression-flag repair on load, build-isolated save directories, and a restricted non-executable save serializer.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article id="storm-silver" class="record" aria-labelledby="storm-silver-title">
+        <header>
+          <p class="category">03 / Handheld balance and QoL patch</p>
+          <h3 id="storm-silver-title"><a class="permalink" href="#storm-silver" title="Link to Pokémon Storm Silver systems breakdown">Pokémon Storm Silver<span aria-hidden="true"> §</span></a></h3>
+          <p class="credit">Cumulative NDS binary, NARC table, and ARM/Thumb runtime patches for handheld play</p>
+        </header>
+        <div class="record-body">
+          <p>A cumulative difficulty and friction-removal pass tailored around competitive-feeling single-player battles on handheld hardware, built through reproducible Python patch scripts and hash-verified backups.</p>
+          <ul class="design-list">
+            <li><strong>Difficulty and combat rebalancing:</strong> Escalated trainer level curves across 728 trainers (2,069 opponent Pokémon, cumulative +5 level adjustment capped at Lv 100), enforced SET battle mode, tightened enemy trainer bag-item rules, and tuned individual starter and roster combat identities (including Drought and stat rebalancing on the Cyndaquil line, Pure Power and Dragon Rush on the Totodile line, Scizor speed tuning, Umbreon Dark Pulse access, and a custom ARM/Thumb rewrite of Fury Cutter into a fixed 4-hit move).</li>
+            <li><strong>Player-experience (QoL) systems:</strong> Removed the HM-slave tax with universal HM compatibility across 505 species records plus an ARM9/Thumb hook allowing field moves without consuming battle move slots, made all 92 TMs reusable while preserving HM semantics, and configured a dedicated dual-screen hybrid handheld layout with controller bindings.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="captures" class="chapter" aria-labelledby="captures-title">
+      <div class="chapter-heading"><span class="page-number" aria-hidden="true">III.</span><h2 id="captures-title">Visual and UI captures</h2></div>
+      <p class="prose">Metadata-stripped Pokémon Colosseum frames captured directly from headless Vulkan verification runs on Steam Deck, showing how custom shaders, held items, and QoL menus integrate into native game UI.</p>
+      <div class="capture-grid">
+        <figure class="capture-card capture-wide">
+          <img src="../../assets/game-engineer/gen8-shiny-comparison.webp" width="1584" height="556" loading="lazy" alt="Side-by-side comparison of the exact same battle send-out frame: stock circular orange sparkle on the left, custom Gen 8 square-shiny prismatic burst on the right.">
+          <figcaption><span class="capture-tag">Frame-locked A/B check</span><strong>Gen 8 Square-Shiny send-out shader:</strong> Comparing the identical battle state before and after replacing the circular burst with rotated hollow-square prismatic sparkles while leaving arena lighting untouched.</figcaption>
+        </figure>
+        <figure class="capture-card">
+          <img src="../../assets/game-engineer/aurora-blast-vfx.webp" width="768" height="480" loading="lazy" alt="Suicune launching Aurora Blast with a custom emerald, cyan, and violet Northern Lights GLSL beam shader.">
+          <figcaption><span class="capture-tag">Scoped battle VFX (v4.5)</span><strong>Aurora Blast borealis pass:</strong> Dedicated Northern Lights GLSL shader gated strictly to Suicune’s signature move so stock Ice Beam and Aurora Beam remain untouched.</figcaption>
+        </figure>
+        <figure class="capture-card">
+          <img src="../../assets/game-engineer/abyssal-rush-vfx.webp" width="768" height="480" loading="lazy" alt="Feraligatr surging through a deep indigo and bioluminescent cyan Waterfall shader during Abyssal Rush.">
+          <figcaption><span class="capture-tag">Spread attack VFX (v4.5)</span><strong>Abyssal Rush trench surge:</strong> Custom bioluminescent Waterfall shader preserving double-battle spread targeting across both opponents.</figcaption>
+        </figure>
+        <figure class="capture-card">
+          <img src="../../assets/game-engineer/portable-pc-pda.webp" width="768" height="480" loading="lazy" alt="Overworld P★DA menu in Pokémon Colosseum listing Open P★DA, Move Tutor, Move Relearner, Purify Chamber, Portable PC, and Cancel.">
+          <figcaption><span class="capture-tag">Overworld QoL hub (v4.2)</span><strong>Native P★DA utility menu:</strong> Unites Move Tutor, Move Relearner, Purification Chamber, and Portable PC inside Colosseum’s original menu architecture with safe save-menu guards.</figcaption>
+        </figure>
+        <figure class="capture-card">
+          <img src="../../assets/game-engineer/solar-crest-bag.webp" width="768" height="480" loading="lazy" alt="Native Bag screen highlighting Solar Crest with a three-line tooltip reading: An ESPEON crest. +60% Def, +30% SpA Heals 3/16 HP/turn.">
+          <figcaption><span class="capture-tag">Held-item design (v4.3)</span><strong>Weakness-covering species Crests:</strong> Custom Solar and Lunar Crests auto-awarded into the Bag with native three-line tooltips, duplicate checks across storage, and verified Gen III and Gen IV combat math.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="workflow" class="chapter" aria-labelledby="workflow-title">
+      <div class="chapter-heading"><span class="page-number" aria-hidden="true">IV.</span><h2 id="workflow-title">Tools, AI workflow, and playtesting</h2></div>
+      <div class="design-pillars">
+        <article class="pillar">
+          <h3>Where Jean leads vs. where AI helps</h3>
+          <p><strong>Jean owns the design:</strong> target audience, difficulty rules, custom abilities and movesets, item balance, visual direction, and live personal playthroughs on Steam Deck. Nothing ships until it feels right in his hands.</p>
+          <p><strong>AI coding assistants accelerate engineering and QA:</strong> inspecting binary tables and runtime hooks, writing reproducible Python/C/Lua patches, iterating on GLSL fragment shaders, running deterministic combat-math suites (57,150+ automated LuaJIT/Python-Lupa assertions in Yellow Voxel; 24-to-36-case Gen III and Gen IV battle labs plus ELF/linker audits in Colosseum), and performing read-only pre-install diff reviews.</p>
+        </article>
+        <article class="pillar">
+          <h3>Toolchain and personal playtest loop</h3>
+          <p><strong>Tools used:</strong> C/C++ host hooks, GNU BFD linker and ELF audits, Vulkan/GLSL shaders, LÖVE 11.5 with LuaJIT and Python-Lupa verification suites, Python NDS/NARC binary patchers, ARM/Thumb assembly hooks, and sandboxed headless Vulkan frame capture.</p>
+          <p><strong>Iteration from real runs:</strong> Every major change was iterated through Jean’s own handheld playthroughs. When live play exposed a level-curve dead zone, a soft-lock risk, or a mid-battle sprite reversion after opening party menus, we reproduced the exact state headlessly, patched the root cause, verified rollback safety and save integrity, and shipped a versioned build side-by-side.</p>
+        </article>
+      </div>
+    </section>
+
     <nav class="folio-nav" aria-label="Crew field guide">
       <h2>Elsewhere in the lounge</h2>
       <ul>
